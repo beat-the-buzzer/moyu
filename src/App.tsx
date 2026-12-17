@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import bg from './assets/bg.jpg'
 import './App.css'
 
 const DAY_SECONDS = 24 * 60 * 60
@@ -145,7 +146,7 @@ function App() {
   const percent = stats.progress * 100
 
   return (
-    <div className="page">
+    <div className="page" style={{ backgroundImage: `url(${bg})` }}>
       <main className="panel">
         <header className="panel-head">
           <div>
